@@ -55,11 +55,6 @@ ML system predicting employee churn using ensemble methods. Achieved 89% AUC-ROC
 
 ---
 
-### 🖼️ [3D Gaussian Splatting](https://github.com/pranithapadala/gaussian-splatting-macOS)
-Contributed to cutting-edge 3D scene reconstruction using Gaussian Splatting. Optimized for macOS deployment with performance improvements.
-
-**Tech Stack:** Python • PyTorch • Computer Vision • 3D Graphics  
-**Highlights:** Real-time rendering • Novel view synthesis • macOS optimization
 
 ---
 
